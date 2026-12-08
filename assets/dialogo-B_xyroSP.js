@@ -1,0 +1,1 @@
+import{K as e,k as t,q as n}from"./index-CsOH-H_m.js";function r(e){return n(t.acoes,e)}function i(n){return e(t.acoes,n)}export{i as n,r as t};

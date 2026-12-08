@@ -1,0 +1,6 @@
+import{H as e,V as t,j as n,k as r}from"./index-CsOH-H_m.js";function i(e,t,r=!1){return n(e,t,{numerico:r})}function a(e){return[...e].sort((e,t)=>i(e.nome,t.nome))}function o(e){return e.replace(/\D/g,``)}function s(e){let t=o(e);return t.length===12||t.length===13?t.startsWith(`55`)?t.slice(2):``:t.length===10||t.length===11?t:``}function c(e){let t=s(e);return t===``||Number(t.slice(0,2))<11?!1:t.length===11?t.startsWith(`9`,2):/^[2-5]/.test(t.slice(2))}function l(e){let t=o(e);return t===``?``:e.trimStart().startsWith(`+`)?t:t.length===10||t.length===11?`55${t}`:t}function u(n,r){return r===``?t:e`<dt>${n}</dt><dd>${r}</dd>`}function d(t){return t===void 0||t.telefone===``?``:e`
+    <a href=${`tel:${t.telefone.replace(/[^\d+]/g,``)}`}>${t.telefone}</a> ·
+    <a href=${`https://wa.me/${l(t.telefone)}`} target="_blank" rel="noopener noreferrer">
+      ${r.contatos.whatsapp}
+    </a>
+  `}function f(e){return e.target.checked}function p(e){return e.target.value}export{c as a,p as i,u as n,i as o,f as r,a as s,d as t};
